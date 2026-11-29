@@ -1,6 +1,14 @@
 {
  "signals": [
   {
+   "title": "Suresh Menon Joins Sazerac-John Distilleries to Lead Corporate Advocacy and Regulatory Affairs in India",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV1N3bUFYdDlFYURhN3g5TzRVWndrLWI1c0FnUnpIOWdiV05Palg0d1RrTWxvcFVQQUpvTWdaUkQ4OE02bEp1Ri1LZkV1TnFVa01mb2djaWM2aFZqYVV6ZGZNM3NLMHpSV2Y5RjhuYTNSZlpOblYxN0JEa2FEeFp6R0J4TkVVaDNjUGF5YnU2bER6cHQxU0JRUW8xakZaTFVBWTJOSVNpZjU?oc=5",
+   "source": "Aabkari Times",
+   "date": "2026-11-27",
+   "kind": "Policy / govt-affairs leader moved (a seat or a new team opens)",
+   "new": false
+  },
+  {
    "title": "Vivek Vats Joins Micron Technology as Director \u2013 Government and Public Affairs, India",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRHVYN3JFRDJ2MmJGX2JzRWhtMDZqcVRwSkRxV1RBc21nV09kOUstb2R4QTVpQjJCVk5GOUoxaW1GaTlmempuWnZMTVVIZWJGQW4tY2ZhTURqRElObGV1VDVWMWlyWFFEeWxhbXJTR1N5Q29PVG81YjVsQ2o5MElDUGJmcEdwWGNGRzNINkhkdHlNWHc3UzNseHNNLXVBcVdrUVhGMQ?oc=5",
    "source": "https://hrtoday.in/",
@@ -38,7 +46,7 @@
    "source": "The Business Standard",
    "date": "2026-11-17",
    "kind": "Policy / govt-affairs leader moved (a seat or a new team opens)",
-   "new": true
+   "new": false
   },
   {
    "title": "Mumbai Water Metro: TYPSA-RINA JV Picked as Consultant for \u20b91,621 Cr Phase 1 With 16 Routes and 26 Terminals",
@@ -46,7 +54,7 @@
    "source": "Metro Rail News",
    "date": "2026-11-21",
    "kind": "Advisory / PMU tender (consultancies will staff up)",
-   "new": true
+   "new": false
   },
   {
    "title": "Mumbai Water Metro Phase 1: MMB appoints project management and environmental consultants",
@@ -67,23 +75,6 @@
  ],
  "page_changes": [
   {
-   "company": "Google India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/?location=India",
-   "role_words": [
-    "government",
-    "operations",
-    "policy"
-   ]
-  },
-  {
-   "company": "Lendingkart",
-   "url": "https://www.lendingkart.com/careers/",
-   "role_words": [
-    "policy",
-    "regulatory"
-   ]
-  },
-  {
    "company": "Microsoft India",
    "url": "https://jobs.careers.microsoft.com/global/en/search?lc=India",
    "role_words": [
@@ -91,20 +82,11 @@
     "operations",
     "policy"
    ]
-  },
-  {
-   "company": "Sattva Consulting",
-   "url": "https://careers.kula.ai/sattva",
-   "role_words": [
-    "government",
-    "operations",
-    "strategy"
-   ]
   }
  ],
- "generated": "2026-11-28 10:20 UTC",
+ "generated": "2026-11-29 10:17 UTC",
  "companies": 345,
- "raw_jobs": 21222,
+ "raw_jobs": 21304,
  "matched": [
   {
    "company": "Karya",
@@ -677,35 +659,6 @@
    "new": false
   },
   {
-   "company": "indgovtjobs",
-   "title": "AIU Young Professionals & Consultant Recruitment 2026: Notification for 06 Posts | Last Date 23-08-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/07/aiu-young-professionals-consultant.html",
-   "posted": "2026-07-27",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/07/aiu-young-professionals-consultant.html",
-   "score": 51,
-   "why": {
-    "years_asked": 3,
-    "where": "india",
-    "title_hits": [
-     "consultant"
-    ],
-    "boosts": [
-     "government",
-     "ministry",
-     "public sector",
-     "policy",
-     "mba",
-     "public policy",
-     "governance"
-    ]
-   },
-   "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
    "company": "Paytm",
    "title": "Program Management - Lending Partnerships",
    "location": "Mumbai, Maharashtra",
@@ -731,199 +684,6 @@
     ]
    },
    "first_seen": "2026-11-12",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "NPPA Consultant & Young Professional Recruitment 2026 \u2013 Apply for 07 Vacancies | Last Date 26-10-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/10/nppa-consultant-young-professional.html",
-   "posted": "2026-10-24",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/10/nppa-consultant-young-professional.html",
-   "score": 50,
-   "why": {
-    "years_asked": 2,
-    "where": "india",
-    "title_hits": [
-     "young professional",
-     "consultant"
-    ],
-    "boosts": [
-     "government",
-     "ministry",
-     "regulatory",
-     "public sector",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "AS-CFMS Recruitment 2026 \u2013 Apply for 36 Consultant, IT Expert, Project Manager & Other Posts",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/10/as-cfms-recruitment.html",
-   "posted": "2026-10-31",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/10/as-cfms-recruitment.html",
-   "score": 48,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "consultant"
-    ],
-    "boosts": [
-     "government",
-     "public sector",
-     "policy",
-     "mba",
-     "grievance",
-     "governance"
-    ]
-   },
-   "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "Young Professional Recruitment 2026 \u2013 Latest YP Central Govt Jobs 500+ Vacancies",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/07/Young-Professional-Recruitment.html",
-   "posted": "2026-10-20",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/07/Young-Professional-Recruitment.html",
-   "score": 48,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "young professional"
-    ],
-    "boosts": [
-     "government",
-     "ministry",
-     "regulatory",
-     "public sector",
-     "mba",
-     "aadhaar"
-    ]
-   },
-   "first_seen": "2026-11-06",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "BIRAC Young Professional Recruitment 2026: Apply Online for 02 Posts | Last Date 11-10-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/09/birac-young-professional-recruitment.html",
-   "posted": "2026-10-10",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/09/birac-young-professional-recruitment.html",
-   "score": 48,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "young professional"
-    ],
-    "boosts": [
-     "government",
-     "regulatory",
-     "public sector",
-     "policy",
-     "mba",
-     "public policy"
-    ]
-   },
-   "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "KVIC South Zone Young Professional Vacancy 2026 Apply Online 10 Posts | Last Date 20-10-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/09/kvic-south-zone-young-professional.html",
-   "posted": "2026-09-21",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/09/kvic-south-zone-young-professional.html",
-   "score": 45,
-   "why": {
-    "years_asked": 2,
-    "where": "india",
-    "title_hits": [
-     "young professional"
-    ],
-    "boosts": [
-     "government",
-     "ministry",
-     "public sector",
-     "registration",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-11-05",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "ADA Consultant Recruitment 2026: Apply for Technical & Non Technical Posts | Last Date 08-08-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/08/ada-consultant-recruitment.html",
-   "posted": "2026-08-05",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/08/ada-consultant-recruitment.html",
-   "score": 45,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "consultant"
-    ],
-    "boosts": [
-     "government",
-     "ministry",
-     "public sector",
-     "state government",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "NFRA Young Professional Recruitment 2026 \u2013 Notification for 09 Posts | Last Date 02-08-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/06/nfra-young-professional-recruitment.html",
-   "posted": "2026-08-02",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/06/nfra-young-professional-recruitment.html",
-   "score": 45,
-   "why": {
-    "years_asked": 2,
-    "where": "india",
-    "title_hits": [
-     "young professional"
-    ],
-    "boosts": [
-     "government",
-     "ministry",
-     "regulatory",
-     "public sector",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-11-06",
    "new": false
   },
   {
@@ -1003,7 +763,7 @@
     ]
    },
    "first_seen": "2026-11-28",
-   "new": true
+   "new": false
   },
   {
    "company": "Tarutium Global Consulting",
@@ -1081,58 +841,6 @@
     ]
    },
    "first_seen": "2026-11-01",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "NDSA Young Professional Recruitment 2026: Apply for 02 Posts | Last Date 22-08-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/08/ndsa-young-professional-recruitment.html",
-   "posted": "2026-08-20",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/08/ndsa-young-professional-recruitment.html",
-   "score": 42,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "young professional"
-    ],
-    "boosts": [
-     "government",
-     "ministry",
-     "public sector",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "CWC Young Professional Recruitment 2026 Apply Online for 06 Posts, Notification | Last Date 05-08-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/07/cwc-young-professional-recruitment.html",
-   "posted": "2026-08-04",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/07/cwc-young-professional-recruitment.html",
-   "score": 42,
-   "why": {
-    "years_asked": 3,
-    "where": "india",
-    "title_hits": [
-     "young professional"
-    ],
-    "boosts": [
-     "government",
-     "ministry",
-     "public sector",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-11-04",
    "new": false
   },
   {
@@ -1461,7 +1169,7 @@
     ]
    },
    "first_seen": "2026-11-28",
-   "new": true
+   "new": false
   },
   {
    "company": "Dhwani Foundation",
@@ -1664,56 +1372,6 @@
    "new": false
   },
   {
-   "company": "indgovtjobs",
-   "title": "CDOT Young Professional Recruitment 2026 - Apply Online for 05 Posts | Last Date 08-11-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/10/cdot-young-professional-recruitment.html",
-   "posted": "2026-11-06",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/10/cdot-young-professional-recruitment.html",
-   "score": 39,
-   "why": {
-    "years_asked": 2,
-    "where": "india",
-    "title_hits": [
-     "young professional"
-    ],
-    "boosts": [
-     "government",
-     "public sector",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "SPMCIL Young Professional Recruitment 2026 \u2013 Apply Online for 06 Posts | Last Date 17-08-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/07/spmcil-young-professional-recruitment.html",
-   "posted": "2026-08-16",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/07/spmcil-young-professional-recruitment.html",
-   "score": 39,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "young professional"
-    ],
-    "boosts": [
-     "government",
-     "public sector",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
    "company": "Celonis",
    "title": "Associate Technology Consultant - Galaxy Graduate Program",
    "location": "Bangalore, India",
@@ -1875,7 +1533,7 @@
    "date": "Sat, 28 Nov 2026",
    "source": "inc42.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "Kabeer Biswas\u2019 M Raises $9 Mn Led By RTP Global",
@@ -1883,7 +1541,7 @@
    "date": "Fri, 27 Nov 2026",
    "source": "inc42.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "[Weekly funding roundup Nov 21-27] VC inflow dips on modest deal activity",
@@ -1891,7 +1549,7 @@
    "date": "Fri, 27 Nov 2026",
    "source": "yourstory.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "Funding and acquisitions in Indian startups this week [Nov 23- Nov 28]",
@@ -1899,7 +1557,7 @@
    "date": "Sat, 28 Nov 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "Decoding: Henfruit founder retains 58.08% stake after $15 Mn Series A",
@@ -2328,7 +1986,7 @@
   {
    "company": "Brex",
    "ats": "greenhouse",
-   "jobs": 266,
+   "jobs": 262,
    "error": null
   },
   {
@@ -2412,7 +2070,7 @@
   {
    "company": "Checkout.com",
    "ats": "ashby",
-   "jobs": 158,
+   "jobs": 157,
    "error": null
   },
   {
@@ -2490,7 +2148,7 @@
   {
    "company": "Coinbase",
    "ats": "greenhouse",
-   "jobs": 256,
+   "jobs": 257,
    "error": null
   },
   {
@@ -2586,7 +2244,7 @@
   {
    "company": "Deliveroo",
    "ats": "greenhouse",
-   "jobs": 197,
+   "jobs": 198,
    "error": null
   },
   {
@@ -2664,13 +2322,13 @@
   {
    "company": "Elastic",
    "ats": "greenhouse",
-   "jobs": 369,
+   "jobs": 376,
    "error": null
   },
   {
    "company": "ElevenLabs",
    "ats": "ashby",
-   "jobs": 108,
+   "jobs": 109,
    "error": null
   },
   {
@@ -2700,8 +2358,8 @@
   {
    "company": "Expedia Group",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
+   "jobs": 11,
+   "error": null
   },
   {
    "company": "Experian",
@@ -2712,8 +2370,8 @@
   {
    "company": "FactSet",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://factset.wd108.myworkdayjobs.com/wday/cxs/factset/FactSetCareers/job"
+   "jobs": 18,
+   "error": null
   },
   {
    "company": "Fam (FamPay)",
@@ -2730,8 +2388,8 @@
   {
    "company": "FHI 360",
    "ats": "workday",
-   "jobs": 2,
-   "error": null
+   "jobs": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Port"
   },
   {
    "company": "Fidelity Investments",
@@ -2784,8 +2442,8 @@
   {
    "company": "FTI Consulting",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://fticonsulting.wd108.myworkdayjobs.com/wday/cxs/fticonsulting/FTICon"
+   "jobs": 3,
+   "error": null
   },
   {
    "company": "Furlenco",
@@ -2892,13 +2550,13 @@
   {
    "company": "GovTech Singapore",
    "ats": "greenhouse",
-   "jobs": 263,
+   "jobs": 261,
    "error": null
   },
   {
    "company": "Grab",
    "ats": "smartrecruiters",
-   "jobs": 448,
+   "jobs": 447,
    "error": null
   },
   {
@@ -3121,7 +2779,7 @@
    "company": "Kyndryl",
    "ats": "workday",
    "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalC"
+   "error": null
   },
   {
    "company": "Labcorp",
@@ -3240,8 +2898,8 @@
   {
    "company": "Morningstar (incl. DBRS ratings)",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/morningstar/"
+   "jobs": 33,
+   "error": null
   },
   {
    "company": "Mozilla",
@@ -3396,7 +3054,7 @@
   {
    "company": "Payoneer",
    "ats": "greenhouse",
-   "jobs": 94,
+   "jobs": 95,
    "error": null
   },
   {
@@ -3588,7 +3246,7 @@
   {
    "company": "Samsara",
    "ats": "greenhouse",
-   "jobs": 297,
+   "jobs": 316,
    "error": null
   },
   {
@@ -3762,7 +3420,7 @@
   {
    "company": "Sumo Logic",
    "ats": "greenhouse",
-   "jobs": 26,
+   "jobs": 25,
    "error": null
   },
   {
@@ -3780,7 +3438,7 @@
   {
    "company": "Swiggy",
    "ats": "smartrecruiters",
-   "jobs": 152,
+   "jobs": 151,
    "error": null
   },
   {
@@ -3852,8 +3510,8 @@
   {
    "company": "The Nature Conservancy",
    "ats": "workday",
-   "jobs": 3,
-   "error": null
+   "jobs": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://nature.wd108.myworkdayjobs.com/wday/cxs/nature/ExternalCareers/jobs"
   },
   {
    "company": "The Nudge Institute",
@@ -3888,7 +3546,7 @@
   {
    "company": "Toast",
    "ats": "greenhouse",
-   "jobs": 298,
+   "jobs": 296,
    "error": null
   },
   {
@@ -3918,7 +3576,7 @@
   {
    "company": "Truecaller",
    "ats": "greenhouse",
-   "jobs": 32,
+   "jobs": 33,
    "error": null
   },
   {
@@ -4032,7 +3690,7 @@
   {
    "company": "Wise",
    "ats": "smartrecruiters",
-   "jobs": 418,
+   "jobs": 417,
    "error": null
   },
   {
@@ -4164,7 +3822,7 @@
   {
    "company": "Feed: reliefweb_rss_india",
    "ats": "feed",
-   "jobs": 0,
+   "jobs": 4,
    "error": null
   }
  ]
