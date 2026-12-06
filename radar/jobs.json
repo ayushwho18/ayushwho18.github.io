@@ -17,12 +17,12 @@
    "new": false
   },
   {
-   "title": "BMW Group India appoints Puneet Anand to lead government relations and corporate affairs",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQmNXN0tVQkFwV251UE5GOXlvSC1VTGFpQTRwSURPV3VnWTI5V2FEb1Zwb0MwMG9oRm9NVkNfTGRuVXFNZWRld01LQzYyNjZya3U1YWp1eXE2c1RIRkxXanhQZ2gwUzA3cUtvMElwSE5MbjNTT2JFeVFrLUdWN01kMjVESFJZUFVoSkM2ZGF1cG82YUZDYjU5SUp6ZXk0dXVaNmtVZVpPeldSZGJTamxramlYR19rd0pTSVFxU1UwSlI?oc=5",
-   "source": "Adgully",
+   "title": "BMW Group India Appoints Puneet Anand As Director Of Government Relations And Corporate Affairs",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVC1lR0F1dXV1RUM2SEpaQjUtU2x0blV2dS1tRHk5eHJBV2NSZk1zNVEwTUJUbGcyNXVFNlNOeGgyMGI1RHhpR3VSTDEzWG1RNnFQazE3YnNzT0VqVlJTdnBlYjFsNFdmU2dVMFFoQk1fZG5LNS1hMzRhTlA4MmpleDhabGZ0cF9kaER6VVVKeUlWMTIxQ3NQLXpwcURVeXBmaWZLYXhEbUIxUFpQWjQyQ2ttb1Jycm83dWxkSGVQZTVmTWtXbzNRMWUwS1lsaW8?oc=5",
+   "source": "BW Auto World",
    "date": "2026-11-17",
    "kind": "Policy / govt-affairs leader moved (a seat or a new team opens)",
-   "new": true
+   "new": false
   },
   {
    "title": "Unilever Bangladesh appoints Shahidul Islam as corporate affairs, sustainability director",
@@ -38,7 +38,7 @@
    "source": "LiveChennai",
    "date": "2026-12-03",
    "kind": "Advisory / PMU tender (consultancies will staff up)",
-   "new": true
+   "new": false
   },
   {
    "title": "Mumbai Water Metro: TYPSA-RINA JV Picked as Consultant for \u20b91,621 Cr Phase 1 With 16 Routes and 26 Terminals",
@@ -59,28 +59,10 @@
  ],
  "page_changes": [
   {
-   "company": "Google India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/?location=India",
-   "role_words": [
-    "government",
-    "operations",
-    "partnership",
-    "policy"
-   ]
-  },
-  {
    "company": "Jar",
    "url": "https://www.myjar.app/careers",
    "role_words": [
     "policy"
-   ]
-  },
-  {
-   "company": "Lendingkart",
-   "url": "https://www.lendingkart.com/careers/",
-   "role_words": [
-    "policy",
-    "regulatory"
    ]
   },
   {
@@ -93,23 +75,6 @@
    ]
   },
   {
-   "company": "PhonePe",
-   "url": "https://www.phonepe.com/careers/job-openings/",
-   "role_words": [
-    "policy"
-   ]
-  },
-  {
-   "company": "Sahamati",
-   "url": "https://sahamati.org.in/careers/",
-   "role_words": [
-    "operations",
-    "policy",
-    "regulatory",
-    "strategy"
-   ]
-  },
-  {
    "company": "Sattva Consulting",
    "url": "https://careers.kula.ai/sattva",
    "role_words": [
@@ -118,9 +83,9 @@
    ]
   }
  ],
- "generated": "2026-12-05 10:38 UTC",
+ "generated": "2026-12-06 10:18 UTC",
  "companies": 345,
- "raw_jobs": 20616,
+ "raw_jobs": 20720,
  "matched": [
   {
    "company": "Karya",
@@ -341,7 +306,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "National Health Systems Resource Centre (NHSRC)",
@@ -367,7 +332,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "OpenAI",
@@ -1017,7 +982,7 @@
    "title": "Enterprise Program Manager 3",
    "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Enterprise-Program-Manager-3_JR10036801",
-   "posted": "Posted Yesterday",
+   "posted": "Posted 2 Days Ago",
    "team": "",
    "id": "wd:genpact:/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Enterprise-Program-Manager-3_JR10036801",
    "sector": "BPM/consulting-IN",
@@ -1037,7 +1002,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "indgovtjobs",
@@ -1249,7 +1214,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "CoE Child Health & Nutrition, Capital Hospital, Bhubaneswar (Supported by UNICEF)",
@@ -1275,14 +1240,14 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "Genpact",
    "title": "Consultant, Enterprise Data Advisory 4A",
    "location": "1401-G-India: 14-45, Uppal, STPI, Hyderabad",
    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Consultant--Enterprise-Data-Advisory-4A_JR10037877-1",
-   "posted": "Posted Yesterday",
+   "posted": "Posted 2 Days Ago",
    "team": "",
    "id": "wd:genpact:/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Consultant--Enterprise-Data-Advisory-4A_JR10037877-1",
    "sector": "BPM/consulting-IN",
@@ -1301,7 +1266,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "Teachmint",
@@ -1588,7 +1553,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "Meesho (incl. Financial Services)",
@@ -1717,7 +1682,7 @@
    "title": "Consultant - Enterprise Risk Advisory 4B",
    "location": "1415-G-ENTERPRISE RISK CONSULTING: FF, 22B, Gurgaon",
    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-G-ENTERPRISE-RISK-CONSULTING-FF-22B-Gurgaon/Consultant---Enterprise-Risk-Advisory-4B_JR10038607",
-   "posted": "Posted 3 Days Ago",
+   "posted": "Posted 4 Days Ago",
    "team": "",
    "id": "wd:genpact:/job/1415-G-ENTERPRISE-RISK-CONSULTING-FF-22B-Gurgaon/Consultant---Enterprise-Risk-Advisory-4B_JR10038607",
    "sector": "BPM/consulting-IN",
@@ -1735,14 +1700,14 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "Genpact",
    "title": "Associate Consultant - Enterprise Risk Advisory 4A",
    "location": "1415-G-ENTERPRISE RISK CONSULTING: FF, 22B, Gurgaon",
    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-G-ENTERPRISE-RISK-CONSULTING-FF-22B-Gurgaon/Associate-Consultant---Enterprise-Risk-Advisory-4A_JR10011960",
-   "posted": "Posted 4 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "team": "",
    "id": "wd:genpact:/job/1415-G-ENTERPRISE-RISK-CONSULTING-FF-22B-Gurgaon/Associate-Consultant---Enterprise-Risk-Advisory-4A_JR10011960",
    "sector": "BPM/consulting-IN",
@@ -1760,7 +1725,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "Inductus Limited",
@@ -1913,31 +1878,6 @@
    "new": false
   },
   {
-   "company": "Zebra Technologies",
-   "title": "Business Process Analyst - Global Trade Compliance, Transportation and Logistics",
-   "location": "Bengaluru, India",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Business-Process-Analyst---Global-Trade-Compliance--Transportation-and-Logistics_JR103808",
-   "posted": "Posted 2 Days Ago",
-   "team": "",
-   "id": "wd:zebra:/job/Bengaluru-India/Business-Process-Analyst---Global-Trade-Compliance--Transportation-and-Logistics_JR103808",
-   "sector": "tech-global",
-   "score": 39,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "compliance"
-    ],
-    "boosts": [
-     "policy",
-     "stakeholder",
-     "compliance"
-    ]
-   },
-   "first_seen": "2026-12-05",
-   "new": true
-  },
-  {
    "company": "indgovtjobs",
    "title": "CDOT Young Professional Recruitment 2026 - Apply Online for 05 Posts | Last Date 08-11-2026",
    "location": "India",
@@ -2016,7 +1956,7 @@
    "title": "Program Manager, Technology Delivery 3",
    "location": "1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad",
    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Program-Manager--Technology-Delivery-3_JR10037809",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "team": "",
    "id": "wd:genpact:/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Program-Manager--Technology-Delivery-3_JR10037809",
    "sector": "BPM/consulting-IN",
@@ -2033,7 +1973,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "InMobi",
@@ -2157,7 +2097,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
    "company": "Teachmint",
@@ -2194,33 +2134,25 @@
    "new": false
   },
   {
-   "title": "From Astrobase To Secret Alchemist  \u2014 Indian Startups Raised About $219 Mn This Week",
-   "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
+   "title": "Madhuri Dixit\u2019s Son Ryan Nene\u2019s AI Startup Interlatent Secures Y Combinator Backing",
+   "url": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/",
    "date": "Sat, 05 Dec 2026",
    "source": "inc42.com",
    "sector": "",
    "new": true
   },
   {
+   "title": "From Astrobase To Secret Alchemist  \u2014 Indian Startups Raised About $219 Mn This Week",
+   "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
+   "date": "Sat, 05 Dec 2026",
+   "source": "inc42.com",
+   "sector": "",
+   "new": false
+  },
+  {
    "title": "Gaurav Munjal\u2019s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
    "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
    "date": "Fri, 04 Dec 2026",
-   "source": "inc42.com",
-   "sector": "",
-   "new": true
-  },
-  {
-   "title": "SUK-M Bags Funding To Develop Nuclear Power For Industrial Users",
-   "url": "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users/",
-   "date": "Fri, 04 Dec 2026",
-   "source": "inc42.com",
-   "sector": "",
-   "new": true
-  },
-  {
-   "title": "Travelstack Raises \u20b9298 Cr From Anchor Investors Ahead Of IPO",
-   "url": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
-   "date": "Thu, 03 Dec 2026",
    "source": "inc42.com",
    "sector": "",
    "new": false
@@ -2231,6 +2163,14 @@
    "date": "Fri, 04 Dec 2026",
    "source": "yourstory.com",
    "sector": "",
+   "new": false
+  },
+  {
+   "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
+   "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
+   "date": "Sun, 06 Dec 2026",
+   "source": "yourstory.com",
+   "sector": "",
    "new": true
   },
   {
@@ -2239,7 +2179,7 @@
    "date": "Fri, 04 Dec 2026",
    "source": "yourstory.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
@@ -2247,7 +2187,7 @@
    "date": "Sat, 05 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "RTP Global leads $3.5 Mn seed round in enterprise technology startup Isomorph",
@@ -2482,7 +2422,7 @@
   {
    "company": "Agoda",
    "ats": "greenhouse",
-   "jobs": 330,
+   "jobs": 324,
    "error": null
   },
   {
@@ -2542,7 +2482,7 @@
   {
    "company": "Anthropic",
    "ats": "greenhouse",
-   "jobs": 668,
+   "jobs": 667,
    "error": null
   },
   {
@@ -2602,8 +2542,8 @@
   {
    "company": "Autodesk",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
+   "jobs": 1,
+   "error": null
   },
   {
    "company": "Awfis",
@@ -2662,8 +2602,8 @@
   {
    "company": "Blackstone",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Car"
+   "jobs": 18,
+   "error": null
   },
   {
    "company": "Block",
@@ -2680,8 +2620,8 @@
   {
    "company": "Boeing",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs"
+   "jobs": 7,
+   "error": null
   },
   {
    "company": "Bolna AI",
@@ -2692,7 +2632,7 @@
   {
    "company": "Brex",
    "ats": "greenhouse",
-   "jobs": 262,
+   "jobs": 260,
    "error": null
   },
   {
@@ -2704,14 +2644,14 @@
   {
    "company": "Broadridge",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/jobs"
+   "jobs": 38,
+   "error": null
   },
   {
    "company": "Brookfield",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfield/job"
+   "jobs": 9,
+   "error": null
   },
   {
    "company": "BrowserStack",
@@ -2746,7 +2686,7 @@
   {
    "company": "Capital One",
    "ats": "workday",
-   "jobs": 12,
+   "jobs": 13,
    "error": null
   },
   {
@@ -2890,7 +2830,7 @@
   {
    "company": "Coursera",
    "ats": "greenhouse",
-   "jobs": 34,
+   "jobs": 33,
    "error": null
   },
   {
@@ -2932,7 +2872,7 @@
   {
    "company": "Databricks",
    "ats": "greenhouse",
-   "jobs": 847,
+   "jobs": 846,
    "error": null
   },
   {
@@ -3028,7 +2968,7 @@
   {
    "company": "Elastic",
    "ats": "greenhouse",
-   "jobs": 364,
+   "jobs": 366,
    "error": null
   },
   {
@@ -3094,14 +3034,14 @@
   {
    "company": "FHI 360",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Port"
+   "jobs": 5,
+   "error": null
   },
   {
    "company": "Fidelity Investments",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs"
+   "jobs": 18,
+   "error": null
   },
   {
    "company": "Figma",
@@ -3178,8 +3118,8 @@
   {
    "company": "GE Aerospace",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalS"
+   "jobs": 10,
+   "error": null
   },
   {
    "company": "GE Vernova",
@@ -3256,13 +3196,13 @@
   {
    "company": "GovTech Singapore",
    "ats": "greenhouse",
-   "jobs": 268,
+   "jobs": 267,
    "error": null
   },
   {
    "company": "Grab",
    "ats": "smartrecruiters",
-   "jobs": 431,
+   "jobs": 430,
    "error": null
   },
   {
@@ -3298,7 +3238,7 @@
   {
    "company": "Harvey",
    "ats": "ashby",
-   "jobs": 367,
+   "jobs": 366,
    "error": null
   },
   {
@@ -3520,7 +3460,7 @@
   {
    "company": "Loop Health",
    "ats": "keka",
-   "jobs": 26,
+   "jobs": 27,
    "error": null
   },
   {
@@ -3604,8 +3544,8 @@
   {
    "company": "Morningstar (incl. DBRS ratings)",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/morningstar/"
+   "jobs": 27,
+   "error": null
   },
   {
    "company": "Mozilla",
@@ -3712,7 +3652,7 @@
   {
    "company": "Okta",
    "ats": "greenhouse",
-   "jobs": 360,
+   "jobs": 358,
    "error": null
   },
   {
@@ -3916,7 +3856,7 @@
   {
    "company": "Robinhood",
    "ats": "greenhouse",
-   "jobs": 182,
+   "jobs": 179,
    "error": null
   },
   {
@@ -3952,7 +3892,7 @@
   {
    "company": "Samsara",
    "ats": "greenhouse",
-   "jobs": 298,
+   "jobs": 291,
    "error": null
   },
   {
@@ -4018,7 +3958,7 @@
   {
    "company": "Sid's Farm",
    "ats": "keka",
-   "jobs": 26,
+   "jobs": 28,
    "error": null
   },
   {
@@ -4072,7 +4012,7 @@
   {
    "company": "Snowflake",
    "ats": "ashby",
-   "jobs": 398,
+   "jobs": 399,
    "error": null
   },
   {
@@ -4144,7 +4084,7 @@
   {
    "company": "Swiggy",
    "ats": "smartrecruiters",
-   "jobs": 142,
+   "jobs": 141,
    "error": null
   },
   {
@@ -4252,7 +4192,7 @@
   {
    "company": "Toast",
    "ats": "greenhouse",
-   "jobs": 293,
+   "jobs": 294,
    "error": null
   },
   {
@@ -4306,7 +4246,7 @@
   {
    "company": "Twilio",
    "ats": "greenhouse",
-   "jobs": 102,
+   "jobs": 103,
    "error": null
   },
   {
@@ -4396,7 +4336,7 @@
   {
    "company": "Wise",
    "ats": "smartrecruiters",
-   "jobs": 402,
+   "jobs": 399,
    "error": null
   },
   {
@@ -4426,8 +4366,8 @@
   {
    "company": "World Resources Institute (WRI India)",
    "ats": "workday",
-   "jobs": 7,
-   "error": null
+   "jobs": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs"
   },
   {
    "company": "Yugabyte",
@@ -4438,7 +4378,7 @@
   {
    "company": "Zebra Technologies",
    "ats": "workday",
-   "jobs": 35,
+   "jobs": 33,
    "error": null
   },
   {
@@ -4510,7 +4450,7 @@
   {
    "company": "Feed: devnetjobsindia",
    "ats": "feed",
-   "jobs": 180,
+   "jobs": 178,
    "error": null
   },
   {
@@ -4528,7 +4468,7 @@
   {
    "company": "Feed: reliefweb_rss_india",
    "ats": "feed",
-   "jobs": 0,
+   "jobs": 3,
    "error": null
   }
  ]
