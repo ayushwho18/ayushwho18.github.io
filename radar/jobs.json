@@ -1,12 +1,20 @@
 {
  "signals": [
   {
+   "title": "HCCB Appoints Bratin Roy as Chief Public Affairs, Communications & Sustainability Officer",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFVweWZoU0pQcmt6cTM1aWNnUl90XzliQkpQQ0pfd1k1RThPMm5CVnVTdlk2NF9kRmkxNkpxYmRnbUxvUTYtWmE4Sy1JMkg2b1lmbHZPTzZ6RFp4RTg4clhIdFFuRlIzQ3NyRkFRVG40a2dNZUk4aHduZnN0SGJRZE9mbzBaNUFhYXp1dHRVNmcyZmZPTWtuNDcyLVA4cmtDZGw0b2QxTzhIX2NBYWVvOEs1QVI4YTltdGlETnFQRXJBMUJZTWJncVQ3cVlwS0tRZy1PRlFsQzZreEtmbElQRmpJMkxwYUR3ZmJwV2I4Wk9URk52REs2TQ?oc=5",
+   "source": "Exchange4Media",
+   "date": "2026-12-09",
+   "kind": "Policy / govt-affairs leader moved (a seat or a new team opens)",
+   "new": true
+  },
+  {
    "title": "Shivnath Thukral to Lead Google\u2019s Government Affairs and Public Policy in India",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVl9Xb1Q4UjhmWEdpUGJPWjh0NnhEZ2ZCQl9Mbk9Xa1pFZjFNRlJmZnFJZndFVkppV0FrdFB3WnVTUFJXbjFPdlp5MEI4V3d0T2FNR0RQOHY3ODZ6RHkwdVlJNEE4R2duaUJxdFNxMmtvM095ckdsQkdLQmN5dm9GZ3lHWjFKQXFORUV1M184dlAxcWpLY3I3dW9RLURrbGs?oc=5",
    "source": "https://hrtoday.in/",
    "date": "2026-12-08",
    "kind": "Policy / govt-affairs leader moved (a seat or a new team opens)",
-   "new": true
+   "new": false
   },
   {
    "title": "Meta looks to appoint public policy chief in India amid growing friction with Modi government: Report",
@@ -14,22 +22,6 @@
    "source": "Livemint",
    "date": "2026-11-19",
    "kind": "Policy / govt-affairs leader moved (a seat or a new team opens)",
-   "new": false
-  },
-  {
-   "title": "Hyundai veteran Puneet Anand joins BMW Group India as director, government relations, corporate affairs and CSR",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObklaLThRVjRiRzk2VENFdWJSYU5hWjZ1V0hjelAzWUJLSDh0OEJHTDdvUkI4MV8wOHRHaGZxVW82NmtFNWtvTTdVMmhia0hCcXlFcy1kYjNMRFFuNEV4YzRPMkhzV0V1QUhjeU9tTnluRHQzSmI1elU5YloyRmNWR2lETzlXQ2NMQzdKZDRIaXZqbGZDcksydjRBeFBLR0hKdWFNX2lrbmtqbGVZWkhsVWlmbEZ1dTFDMHNPMzlFeVU4ampUdWNUdFRWRzNFdmlhbUlrSWhReV80YXBkcjI3a1kwRURsdTNvYWtF?oc=5",
-   "source": "PRmoment India",
-   "date": "2026-11-17",
-   "kind": "Policy / govt-affairs leader moved (a seat or a new team opens)",
-   "new": true
-  },
-  {
-   "title": "Tamil Nadu to Develop 50-Acre Motor Sports City: Initial Work Begins, PWD Invites Consultancy Tender",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zQ3U3VnYxblQzSWYtM0VYNW9TZEdKcm5XaXJCTDdoUGctTG5qZTNheW5MMDFycEotcXcxOHhGZFZMZDhkRndNRG80Ri1hN0g0WlNpYWUxVktydGNLTU9pdGlGYXJ3bDEyUHUySV9wYw?oc=5",
-   "source": "LiveChennai",
-   "date": "2026-12-03",
-   "kind": "Advisory / PMU tender (consultancies will staff up)",
    "new": false
   },
   {
@@ -68,6 +60,14 @@
    ]
   },
   {
+   "company": "J-PAL South Asia",
+   "url": "https://www.povertyactionlab.org/careers",
+   "role_words": [
+    "partnership",
+    "policy"
+   ]
+  },
+  {
    "company": "Jar",
    "url": "https://www.myjar.app/careers",
    "role_words": [
@@ -84,8 +84,8 @@
    ]
   },
   {
-   "company": "Sahamati",
-   "url": "https://sahamati.org.in/careers/",
+   "company": "Perfios",
+   "url": "https://www.perfios.com/careers",
    "role_words": [
     "operations",
     "policy",
@@ -94,17 +94,19 @@
    ]
   },
   {
-   "company": "Sattva Consulting",
-   "url": "https://careers.kula.ai/sattva",
+   "company": "Sahamati",
+   "url": "https://sahamati.org.in/careers/",
    "role_words": [
-    "government",
-    "operations"
+    "operations",
+    "policy",
+    "regulatory",
+    "strategy"
    ]
   }
  ],
- "generated": "2026-12-08 13:09 UTC",
+ "generated": "2026-12-09 14:45 UTC",
  "companies": 345,
- "raw_jobs": 20384,
+ "raw_jobs": 20286,
  "matched": [
   {
    "company": "Karya",
@@ -134,6 +136,35 @@
     ]
    },
    "first_seen": "2026-11-27",
+   "new": false
+  },
+  {
+   "company": "GDI South Asia, Pvt Ltd",
+   "title": "Consultant - LSI Policy and Partnerships Specialist",
+   "location": "Bengaluru, Karnataka",
+   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=308417",
+   "posted": "apply by 1",
+   "team": "",
+   "sector": "Feed: devnetjobsindia",
+   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=308417",
+   "score": 85,
+   "why": {
+    "years_asked": 4,
+    "where": "india",
+    "title_hits": [
+     "policy",
+     "partnerships",
+     "consultant"
+    ],
+    "boosts": [
+     "government",
+     "ministry",
+     "policy",
+     "stakeholder",
+     "governance"
+    ]
+   },
+   "first_seen": "2026-11-19",
    "new": false
   },
   {
@@ -243,33 +274,6 @@
    "new": false
   },
   {
-   "company": "Inductus Limited",
-   "title": "Consultant - Government Engagement (Ministry of Skill Development and Entr...",
-   "location": "New Delhi, Delhi",
-   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309139",
-   "posted": "apply by 0",
-   "team": "",
-   "sector": "Feed: devnetjobsindia",
-   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309139",
-   "score": 77,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "government",
-     "consultant"
-    ],
-    "boosts": [
-     "government",
-     "ministry",
-     "policy",
-     "stakeholder"
-    ]
-   },
-   "first_seen": "2026-12-04",
-   "new": false
-  },
-  {
    "company": "Paytm",
    "title": "Regulatory Compliance- Manager",
    "location": "Noida, Uttar Pradesh",
@@ -323,58 +327,6 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "new": true
-  },
-  {
-   "company": "National Health Systems Resource Centre (NHSRC)",
-   "title": "Junior Consultant \u2013 Health Policy and Integrated Planning/ Human Resources...",
-   "location": "Delhi",
-   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309213",
-   "posted": "apply by 2",
-   "team": "",
-   "sector": "Feed: devnetjobsindia",
-   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309213",
-   "score": 74,
-   "why": {
-    "years_asked": 3,
-    "where": "india",
-    "title_hits": [
-     "policy",
-     "consultant"
-    ],
-    "boosts": [
-     "ministry",
-     "policy",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-12-05",
-   "new": false
-  },
-  {
-   "company": "National Health Systems Resource Centre (NHSRC)",
-   "title": "Consultant \u2013 Health Policy and Integrated Planning/ Human Resources for He...",
-   "location": "Delhi",
-   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309214",
-   "posted": "apply by 2",
-   "team": "",
-   "sector": "Feed: devnetjobsindia",
-   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309214",
-   "score": 74,
-   "why": {
-    "years_asked": 3,
-    "where": "india",
-    "title_hits": [
-     "policy",
-     "consultant"
-    ],
-    "boosts": [
-     "ministry",
-     "policy",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-12-05",
    "new": false
   },
   {
@@ -618,7 +570,7 @@
     "boosts": []
    },
    "first_seen": "2026-12-08",
-   "new": true
+   "new": false
   },
   {
    "company": "Inc42",
@@ -640,28 +592,6 @@
     "boosts": []
    },
    "first_seen": "2026-11-01",
-   "new": false
-  },
-  {
-   "company": "Loop Health",
-   "title": "Founder's Office",
-   "location": "Bengaluru",
-   "url": "https://loop.keka.com/careers/jobdetails/48000",
-   "posted": "2026-11-20",
-   "team": "Founder's Office",
-   "id": "kk:loop:48000",
-   "sector": "insurtech-IN (health)",
-   "score": 65,
-   "why": {
-    "years_asked": 4,
-    "where": "india",
-    "title_hits": [
-     "founder's office",
-     "founder"
-    ],
-    "boosts": []
-   },
-   "first_seen": "2026-11-18",
    "new": false
   },
   {
@@ -750,27 +680,6 @@
    },
    "first_seen": "2026-11-14",
    "new": false
-  },
-  {
-   "company": "World Food Programme",
-   "title": "Programme Policy Officer (ENACT Scale-up)",
-   "location": "New Delhi, India, Republic Of",
-   "url": "https://wfp.wd3.myworkdayjobs.com/job_openings/job/New-Delhi-India-Republic-Of/Programme-Policy-Officer--ENACT-Scale-up-_JR129066-1",
-   "posted": "Posted Yesterday",
-   "team": "",
-   "id": "wd:wfp:/job/New-Delhi-India-Republic-Of/Programme-Policy-Officer--ENACT-Scale-up-_JR129066-1",
-   "sector": "UN agency",
-   "score": 60,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "policy"
-    ],
-    "boosts": []
-   },
-   "first_seen": "2026-12-08",
-   "new": true
   },
   {
    "company": "Internet Society",
@@ -872,6 +781,34 @@
    "new": false
   },
   {
+   "company": "indgovtjobs",
+   "title": "NPPA Consultant & Young Professional Recruitment 2026 \u2013 Apply for 07 Vacancies | Last Date 26-10-2026",
+   "location": "India",
+   "url": "https://www.indgovtjobs.in/2026/10/nppa-consultant-young-professional.html",
+   "posted": "2026-10-24",
+   "team": "",
+   "sector": "Feed: indgovtjobs",
+   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/10/nppa-consultant-young-professional.html",
+   "score": 50,
+   "why": {
+    "years_asked": 2,
+    "where": "india",
+    "title_hits": [
+     "young professional",
+     "consultant"
+    ],
+    "boosts": [
+     "government",
+     "ministry",
+     "regulatory",
+     "public sector",
+     "mba"
+    ]
+   },
+   "first_seen": "2026-11-04",
+   "new": false
+  },
+  {
    "company": "Airpay",
    "title": "Banking Alliance and Partnerships Manager",
    "location": "Mumbai",
@@ -926,6 +863,34 @@
    },
    "first_seen": "2026-11-03",
    "new": false
+  },
+  {
+   "company": "Groww",
+   "title": "Manager - NBFC Compliance",
+   "location": "Bengaluru, India",
+   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5059901101",
+   "posted": "2026-12-09",
+   "team": "Compliance",
+   "id": "gh:groww:5059901101",
+   "sector": "fintech-IN",
+   "score": 48,
+   "why": {
+    "years_asked": null,
+    "where": "india",
+    "title_hits": [
+     "compliance"
+    ],
+    "boosts": [
+     "regulatory",
+     "rbi",
+     "policy",
+     "compliance",
+     "lending",
+     "nbfc"
+    ]
+   },
+   "first_seen": "2026-12-09",
+   "new": true
   },
   {
    "company": "indgovtjobs",
@@ -1012,33 +977,6 @@
    "new": false
   },
   {
-   "company": "Genpact",
-   "title": "Enterprise Program Manager 3",
-   "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
-   "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Enterprise-Program-Manager-3_JR10039672",
-   "posted": "Posted Yesterday",
-   "team": "",
-   "id": "wd:genpact:/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Enterprise-Program-Manager-3_JR10039672",
-   "sector": "BPM/consulting-IN",
-   "score": 47,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "program manager",
-     "program"
-    ],
-    "boosts": [
-     "regulatory",
-     "stakeholder",
-     "governance",
-     "compliance"
-    ]
-   },
-   "first_seen": "2026-12-07",
-   "new": false
-  },
-  {
    "company": "Pratham Education Foundation",
    "title": "Program Associate, Partnerships & Collaborations",
    "location": "Safdarjung Enclave, Delhi",
@@ -1063,7 +1001,7 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "new": true
+   "new": false
   },
   {
    "company": "Meri Awaz Trust (MAT)",
@@ -1090,7 +1028,7 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "new": true
+   "new": false
   },
   {
    "company": "Razorpay",
@@ -1117,7 +1055,7 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "new": true
+   "new": false
   },
   {
    "company": "Sadbhavna Sangh \u2013 Kishan Goradia Vishvwavrutti Foundation (KGVF)",
@@ -1144,7 +1082,7 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "new": true
+   "new": false
   },
   {
    "company": "Atlys",
@@ -1206,7 +1144,7 @@
    "title": "Staff Analyst - Workday Techno-Functional Consultant",
    "location": "Bengaluru",
    "url": "https://www.okta.com/company/careers/opportunity/8420236?gh_jid=8420236",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "team": "BT People Legal and Finance Technology",
    "id": "gh:okta:8420236",
    "sector": "tech-global",
@@ -1224,6 +1162,33 @@
    },
    "first_seen": "2026-11-28",
    "new": false
+  },
+  {
+   "company": "Rubrik",
+   "title": "Commercial Compliance Program Manager",
+   "location": "Remote",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8274666?gh_jid=8274666",
+   "posted": "2026-12-08",
+   "team": "Information Security",
+   "id": "gh:rubrik:8274666",
+   "sector": "tech-global (India eng)",
+   "score": 44,
+   "why": {
+    "years_asked": null,
+    "where": "remote",
+    "title_hits": [
+     "program manager",
+     "compliance",
+     "program"
+    ],
+    "boosts": [
+     "regulatory",
+     "governance",
+     "compliance"
+    ]
+   },
+   "first_seen": "2026-12-09",
+   "new": true
   },
   {
    "company": "The University of Chicago Trust (the Trust)",
@@ -1249,58 +1214,6 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "new": true
-  },
-  {
-   "company": "Centre for Catalyzing Change (C3)",
-   "title": "Program Associate-Women Economic Empowerment",
-   "location": "New Delhi, Delhi",
-   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309197",
-   "posted": "apply by 1",
-   "team": "",
-   "sector": "Feed: devnetjobsindia",
-   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309197",
-   "score": 42,
-   "why": {
-    "years_asked": 2,
-    "where": "india",
-    "title_hits": [
-     "program"
-    ],
-    "boosts": [
-     "policy",
-     "stakeholder",
-     "public policy",
-     "hindi"
-    ]
-   },
-   "first_seen": "2026-12-05",
-   "new": false
-  },
-  {
-   "company": "CoE Child Health & Nutrition, Capital Hospital, Bhubaneswar (Supported by UNICEF)",
-   "title": "Consultant - Healthy Diet",
-   "location": "Bhubaneswar, Odisha",
-   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309189",
-   "posted": "apply by 1",
-   "team": "",
-   "sector": "Feed: devnetjobsindia",
-   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309189",
-   "score": 42,
-   "why": {
-    "years_asked": 0,
-    "where": "india",
-    "title_hits": [
-     "consultant"
-    ],
-    "boosts": [
-     "government",
-     "policy",
-     "stakeholder",
-     "public policy"
-    ]
-   },
-   "first_seen": "2026-12-05",
    "new": false
   },
   {
@@ -1327,7 +1240,7 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "new": true
+   "new": false
   },
   {
    "company": "The University of Chicago Trust (the Trust)",
@@ -1353,7 +1266,59 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "new": true
+   "new": false
+  },
+  {
+   "company": "UN Women",
+   "title": "National Technical Consultant \u2013 GRB \u2013 Mumbai, Maharashtra",
+   "location": "Mumbai, Maharashtra",
+   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309024",
+   "posted": "apply by 1",
+   "team": "",
+   "sector": "Feed: devnetjobsindia",
+   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309024",
+   "score": 42,
+   "why": {
+    "years_asked": null,
+    "where": "india",
+    "title_hits": [
+     "consultant"
+    ],
+    "boosts": [
+     "government",
+     "public sector",
+     "state government",
+     "policy"
+    ]
+   },
+   "first_seen": "2026-12-01",
+   "new": false
+  },
+  {
+   "company": "indgovtjobs",
+   "title": "NDSA Young Professional Recruitment 2026: Apply for 02 Posts | Last Date 22-08-2026",
+   "location": "India",
+   "url": "https://www.indgovtjobs.in/2026/08/ndsa-young-professional-recruitment.html",
+   "posted": "2026-08-20",
+   "team": "",
+   "sector": "Feed: indgovtjobs",
+   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/08/ndsa-young-professional-recruitment.html",
+   "score": 42,
+   "why": {
+    "years_asked": null,
+    "where": "india",
+    "title_hits": [
+     "young professional"
+    ],
+    "boosts": [
+     "government",
+     "ministry",
+     "public sector",
+     "mba"
+    ]
+   },
+   "first_seen": "2026-11-04",
+   "new": false
   },
   {
    "company": "indgovtjobs",
@@ -1436,32 +1401,6 @@
   },
   {
    "company": "Atlys",
-   "title": "Program Manager, Marketing",
-   "location": "Delhi HQ",
-   "url": "https://jobs.ashbyhq.com/atlys/c4a24964-7939-4d25-b306-d2dbe1a42257",
-   "posted": "2026-10-23",
-   "team": "Growth ",
-   "pay": "",
-   "id": "ab:atlys:c4a24964-7939-4d25-b306-d2dbe1a42257",
-   "sector": "travel tech-IN",
-   "score": 41,
-   "why": {
-    "years_asked": 3,
-    "where": "india",
-    "title_hits": [
-     "program manager",
-     "program"
-    ],
-    "boosts": [
-     "government",
-     "stakeholder"
-    ]
-   },
-   "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
-   "company": "Atlys",
    "title": "Program Manager, Guest Delight",
    "location": "Delhi HQ",
    "url": "https://jobs.ashbyhq.com/atlys/d47a38d3-fa83-4ad9-95cc-86bea81a8dd4",
@@ -1491,7 +1430,7 @@
    "title": "Program Manager",
    "location": "Gurugram",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8386495",
-   "posted": "2026-12-03",
+   "posted": "2026-12-08",
    "team": "Customer PMO",
    "id": "gh:mongodb:8386495",
    "sector": "tech-global",
@@ -1516,7 +1455,7 @@
    "title": "Partner Program Manager, APJ",
    "location": "Bengaluru",
    "url": "https://www.okta.com/company/careers/opportunity/8245298?gh_jid=8245298",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "team": "Partner Success",
    "id": "gh:okta:8245298",
    "sector": "tech-global",
@@ -1537,32 +1476,27 @@
    "new": false
   },
   {
-   "company": "CoE Child Health & Nutrition, Capital Hospital, Bhubaneswar (Supported by UNICEF)",
-   "title": "State Program Manager- FNHW (Swabhimaan)",
-   "location": "Bhubaneswar, Odisha",
-   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309187",
-   "posted": "apply by 1",
-   "team": "",
-   "sector": "Feed: devnetjobsindia",
-   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309187",
+   "company": "Inc42",
+   "title": "Business Development \u2014 Inc42 Founder\u2019s Program",
+   "location": "New Delhi",
+   "url": "https://inc42.keka.com/careers/jobdetails/173494",
+   "posted": "2026-12-09",
+   "team": "D2CX",
+   "id": "kk:inc42:173494",
+   "sector": "media/startup ecosystem-IN",
    "score": 40,
    "why": {
-    "years_asked": 5,
+    "years_asked": 2,
     "where": "india",
     "title_hits": [
-     "program manager",
+     "business development",
+     "founder",
      "program"
     ],
-    "boosts": [
-     "government",
-     "state government",
-     "policy",
-     "stakeholder",
-     "hindi"
-    ]
+    "boosts": []
    },
-   "first_seen": "2026-12-05",
-   "new": false
+   "first_seen": "2026-12-09",
+   "new": true
   },
   {
    "company": "Meesho (incl. Financial Services)",
@@ -1662,14 +1596,64 @@
    "new": false
   },
   {
-   "company": "Inductus Limited",
-   "title": "State Consultant - Life Skills",
-   "location": "Raipur, Chhattisgarh",
-   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309132",
-   "posted": "apply by 1",
+   "company": "CHETNA",
+   "title": "Program Associate Early Childhood Care and Education -ECCE",
+   "location": "Ahmedabad, Gujarat",
+   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309204",
+   "posted": "apply by 2",
    "team": "",
    "sector": "Feed: devnetjobsindia",
-   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309132",
+   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309204",
+   "score": 39,
+   "why": {
+    "years_asked": 3,
+    "where": "india",
+    "title_hits": [
+     "program"
+    ],
+    "boosts": [
+     "government",
+     "policy",
+     "hindi"
+    ]
+   },
+   "first_seen": "2026-12-09",
+   "new": true
+  },
+  {
+   "company": "EKJUT",
+   "title": "District Program Implementation Coordinator",
+   "location": "India",
+   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309381",
+   "posted": "apply by 2",
+   "team": "",
+   "sector": "Feed: devnetjobsindia",
+   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309381",
+   "score": 39,
+   "why": {
+    "years_asked": null,
+    "where": "india",
+    "title_hits": [
+     "program"
+    ],
+    "boosts": [
+     "government",
+     "policy",
+     "hindi"
+    ]
+   },
+   "first_seen": "2026-12-09",
+   "new": true
+  },
+  {
+   "company": "Genpact",
+   "title": "Consultant - Enterprise Risk Advisory 4B",
+   "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
+   "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Consultant---Enterprise-Risk-Advisory-4B_JR10034037",
+   "posted": "Posted Yesterday",
+   "team": "",
+   "id": "wd:genpact:/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Consultant---Enterprise-Risk-Advisory-4B_JR10034037",
+   "sector": "BPM/consulting-IN",
    "score": 39,
    "why": {
     "years_asked": null,
@@ -1678,13 +1662,13 @@
      "consultant"
     ],
     "boosts": [
-     "government",
-     "policy",
-     "governance"
+     "stakeholder",
+     "governance",
+     "compliance"
     ]
    },
-   "first_seen": "2026-12-04",
-   "new": false
+   "first_seen": "2026-12-09",
+   "new": true
   },
   {
    "company": "Ixigo Trains",
@@ -1734,7 +1718,7 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "new": true
+   "new": false
   },
   {
    "company": "Snitch",
@@ -1784,56 +1768,6 @@
     ]
    },
    "first_seen": "2026-11-01",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "CDOT Young Professional Recruitment 2026 - Apply Online for 05 Posts | Last Date 08-11-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/10/cdot-young-professional-recruitment.html",
-   "posted": "2026-11-06",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/10/cdot-young-professional-recruitment.html",
-   "score": 39,
-   "why": {
-    "years_asked": 2,
-    "where": "india",
-    "title_hits": [
-     "young professional"
-    ],
-    "boosts": [
-     "government",
-     "public sector",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
-   "company": "indgovtjobs",
-   "title": "SPMCIL Young Professional Recruitment 2026 \u2013 Apply Online for 06 Posts | Last Date 17-08-2026",
-   "location": "India",
-   "url": "https://www.indgovtjobs.in/2026/07/spmcil-young-professional-recruitment.html",
-   "posted": "2026-08-16",
-   "team": "",
-   "sector": "Feed: indgovtjobs",
-   "id": "fd:indgovtjobs:https://www.indgovtjobs.in/2026/07/spmcil-young-professional-recruitment.html",
-   "score": 39,
-   "why": {
-    "years_asked": null,
-    "where": "india",
-    "title_hits": [
-     "young professional"
-    ],
-    "boosts": [
-     "government",
-     "public sector",
-     "mba"
-    ]
-   },
-   "first_seen": "2026-11-04",
    "new": false
   },
   {
@@ -1959,32 +1893,6 @@
    "new": false
   },
   {
-   "company": "Public Health Foundation of India (PHFI)",
-   "title": "Program Coordinator/Senior Program Coordinator",
-   "location": "India",
-   "url": "https://devnetjobsindia.org/jobdescription.aspx?job_id=309186",
-   "posted": "apply by 1",
-   "team": "",
-   "sector": "Feed: devnetjobsindia",
-   "id": "fd:devnetjobsindia:https://devnetjobsindia.org/jobdescription.aspx?job_id=309186",
-   "score": 38,
-   "why": {
-    "years_asked": 3,
-    "where": "india",
-    "title_hits": [
-     "program"
-    ],
-    "boosts": [
-     "government",
-     "ministry",
-     "policy",
-     "stakeholder"
-    ]
-   },
-   "first_seen": "2026-12-05",
-   "new": false
-  },
-  {
    "company": "Teachmint",
    "title": "Program Manager (International Markets)",
    "location": "Bangalore",
@@ -2011,57 +1919,49 @@
  ],
  "funding": [
   {
-   "title": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11;\nAU Small Finance Bank bags $100M for climate bets",
-   "url": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
-   "date": "Tue, 08 Dec 2026",
-   "source": "yourstory.com",
-   "sector": "climate",
+   "title": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
+   "url": "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/",
+   "date": "Wed, 09 Dec 2026",
+   "source": "inc42.com",
+   "sector": "",
    "new": true
   },
   {
-   "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
-   "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
+   "title": "The Mega Funding Feast, 2026\u2019s New Fund Launches & More",
+   "url": "https://inc42.com/buzz/the-mega-funding-feast-2026s-new-fund-launches-more/",
+   "date": "Wed, 09 Dec 2026",
+   "source": "inc42.com",
+   "sector": "",
+   "new": true
+  },
+  {
+   "title": "D2C Lunchbox Brand Basil Raises \u20b960 Cr To Expand Into New Categories",
+   "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
+   "date": "Wed, 09 Dec 2026",
+   "source": "inc42.com",
+   "sector": "",
+   "new": true
+  },
+  {
+   "title": "InCred Raises \u20b9445 Cr From Anchor Investors Ahead Of IPO",
+   "url": "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/",
    "date": "Tue, 08 Dec 2026",
    "source": "inc42.com",
    "sector": "",
    "new": true
   },
   {
-   "title": "Sachin Bansal\u2019s Navi Bags $100 Mn From Elevation Capital, Prosus",
-   "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
-   "date": "Tue, 08 Dec 2026",
-   "source": "inc42.com",
-   "sector": "",
-   "new": true
-  },
-  {
-   "title": "Curefoods raises Rs 125 Cr in debt from BlackSoil Capital",
-   "url": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital",
-   "date": "Tue, 08 Dec 2026",
+   "title": "India Inc's next challenge is finding investment opportunities, not funding: S&P",
+   "url": "https://yourstory.com/2026/12/india-incs-next-challenge-finding-investment-opportunities-not-funding-sp",
+   "date": "Wed, 09 Dec 2026",
    "source": "yourstory.com",
    "sector": "",
    "new": true
   },
   {
-   "title": "Mela Ventures raises Rs 440 Cr as first close of Fund II",
-   "url": "https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii",
-   "date": "Tue, 08 Dec 2026",
-   "source": "yourstory.com",
-   "sector": "",
-   "new": true
-  },
-  {
-   "title": "Sachin Bansal-backed Navi raises additional $100M from Elevation Capital, Prosus",
-   "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus",
-   "date": "Tue, 08 Dec 2026",
-   "source": "yourstory.com",
-   "sector": "",
-   "new": true
-  },
-  {
-   "title": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns",
-   "url": "https://yourstory.com/2026/12/proposed-04-upi-merchant-fee-could-raise-rs-24500-cr-annually-while-squeezing-small-shops-study-warns",
-   "date": "Tue, 08 Dec 2026",
+   "title": "Basil raises Rs 60 Cr in Series A round led by Vertex Ventures",
+   "url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures",
+   "date": "Wed, 09 Dec 2026",
    "source": "yourstory.com",
    "sector": "",
    "new": true
@@ -2072,6 +1972,38 @@
    "date": "Tue, 08 Dec 2026",
    "source": "yourstory.com",
    "sector": "",
+   "new": false
+  },
+  {
+   "title": "Exclusive: P-TAL extends its pre-Series A at 75% valuation premium",
+   "url": "https://entrackr.com/exclusive/exclusive-p-tal-extends-its-pre-series-a-at-75-valuation-premium-12880723",
+   "date": "Wed, 09 Dec 2026",
+   "source": "entrackr.com",
+   "sector": "",
+   "new": true
+  },
+  {
+   "title": "Kids\u2019 lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures",
+   "url": "https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174",
+   "date": "Wed, 09 Dec 2026",
+   "source": "entrackr.com",
+   "sector": "",
+   "new": true
+  },
+  {
+   "title": "InCred Holdings secures Rs 445 Cr from anchor investors ahead of Rs 1,494 Cr IPO",
+   "url": "https://entrackr.com/news/incred-holdings-secures-rs-445-cr-from-anchor-investors-ahead-of-rs-1494-cr-ipo-12878512",
+   "date": "Tue, 08 Dec 2026",
+   "source": "entrackr.com",
+   "sector": "",
+   "new": true
+  },
+  {
+   "title": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
+   "url": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137",
+   "date": "Tue, 08 Dec 2026",
+   "source": "entrackr.com",
+   "sector": "",
    "new": true
   },
   {
@@ -2080,7 +2012,7 @@
    "date": "Tue, 08 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "slice announces $100 Mn funding at $570 Mn valuation",
@@ -2088,7 +2020,7 @@
    "date": "Tue, 08 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "Curefoods raises Rs 125 Cr from BlackSoil",
@@ -2096,7 +2028,7 @@
    "date": "Tue, 08 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "Navi raises additional $100 Mn from Elevation Capital and Prosus",
@@ -2104,7 +2036,7 @@
    "date": "Tue, 08 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "OG Capital leads Rs 10 Cr seed round in Craev Foods",
@@ -2112,7 +2044,7 @@
    "date": "Tue, 08 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "Mela Ventures raises Rs 440 Cr in first close of second fund, targets Rs 1,000 Cr corpus",
@@ -2120,7 +2052,7 @@
    "date": "Tue, 08 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "Exclusive: IPF to raise fresh funds at 2.25X valuation premium",
@@ -2128,7 +2060,7 @@
    "date": "Tue, 08 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "ARKLE Energy raises Rs 20 Cr in seed round led by Gruhas",
@@ -2136,7 +2068,7 @@
    "date": "Tue, 08 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital",
@@ -2144,7 +2076,7 @@
    "date": "Mon, 07 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
-   "new": true
+   "new": false
   },
   {
    "title": "Lenskart backs AI customer engagement startup Comify in maiden funding round",
@@ -2190,38 +2122,6 @@
    "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261",
    "date": "Sat, 05 Dec 2026",
-   "source": "entrackr.com",
-   "sector": "",
-   "new": false
-  },
-  {
-   "title": "RTP Global leads $3.5 Mn seed round in enterprise technology startup Isomorph",
-   "url": "https://entrackr.com/snippets/rtp-global-leads-35-mn-seed-round-in-enterprise-technology-startup-isomorph-12862056",
-   "date": "Thu, 03 Dec 2026",
-   "source": "entrackr.com",
-   "sector": "",
-   "new": false
-  },
-  {
-   "title": "Exclusive: Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
-   "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-   "date": "Thu, 03 Dec 2026",
-   "source": "entrackr.com",
-   "sector": "",
-   "new": false
-  },
-  {
-   "title": "Deep-tech startup Anubal Fusion raises Rs 25 Cr led by Rainmatter, Speciale Invest",
-   "url": "https://entrackr.com/snippets/deep-tech-startup-anubal-fusion-raises-rs-25-cr-led-by-rainmatter-speciale-invest-12861899",
-   "date": "Thu, 03 Dec 2026",
-   "source": "entrackr.com",
-   "sector": "",
-   "new": false
-  },
-  {
-   "title": "Agrifood services platform FarMart raises $35 Mn in Series C round",
-   "url": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927",
-   "date": "Thu, 03 Dec 2026",
    "source": "entrackr.com",
    "sector": "",
    "new": false
@@ -2285,19 +2185,19 @@
   {
    "company": "Adyen",
    "ats": "greenhouse",
-   "jobs": 241,
+   "jobs": 235,
    "error": null
   },
   {
    "company": "Agoda",
    "ats": "greenhouse",
-   "jobs": 302,
+   "jobs": 306,
    "error": null
   },
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "jobs": 192,
+   "jobs": 186,
    "error": null
   },
   {
@@ -2309,13 +2209,13 @@
   {
    "company": "Airwallex",
    "ats": "ashby",
-   "jobs": 514,
+   "jobs": 520,
    "error": null
   },
   {
    "company": "Alloy",
    "ats": "greenhouse",
-   "jobs": 32,
+   "jobs": 31,
    "error": null
   },
   {
@@ -2351,7 +2251,7 @@
   {
    "company": "Anthropic",
    "ats": "greenhouse",
-   "jobs": 680,
+   "jobs": 681,
    "error": null
   },
   {
@@ -2369,7 +2269,7 @@
   {
    "company": "Aspora (ex-Vance)",
    "ats": "ashby",
-   "jobs": 10,
+   "jobs": 9,
    "error": null
   },
   {
@@ -2387,7 +2287,7 @@
   {
    "company": "Athena Infonomics",
    "ats": "keka",
-   "jobs": 27,
+   "jobs": 28,
    "error": null
   },
   {
@@ -2399,7 +2299,7 @@
   {
    "company": "Atlys",
    "ats": "ashby",
-   "jobs": 25,
+   "jobs": 24,
    "error": null
   },
   {
@@ -2423,8 +2323,8 @@
   {
    "company": "Barclays",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Si"
+   "jobs": 14,
+   "error": null
   },
   {
    "company": "Baxter",
@@ -2453,7 +2353,7 @@
   {
    "company": "Binance",
    "ats": "greenhouse",
-   "jobs": 226,
+   "jobs": 222,
    "error": null
   },
   {
@@ -2477,7 +2377,7 @@
   {
    "company": "Block",
    "ats": "greenhouse",
-   "jobs": 177,
+   "jobs": 183,
    "error": null
   },
   {
@@ -2495,13 +2395,13 @@
   {
    "company": "Bolna AI",
    "ats": "ashby",
-   "jobs": 9,
+   "jobs": 10,
    "error": null
   },
   {
    "company": "Brex",
    "ats": "greenhouse",
-   "jobs": 263,
+   "jobs": 264,
    "error": null
   },
   {
@@ -2549,13 +2449,13 @@
   {
    "company": "Canva",
    "ats": "smartrecruiters",
-   "jobs": 37,
+   "jobs": 38,
    "error": null
   },
   {
    "company": "Capital One",
    "ats": "workday",
-   "jobs": 10,
+   "jobs": 20,
    "error": null
   },
   {
@@ -2573,7 +2473,7 @@
   {
    "company": "Celonis",
    "ats": "greenhouse",
-   "jobs": 239,
+   "jobs": 242,
    "error": null
   },
   {
@@ -2609,19 +2509,19 @@
   {
    "company": "Cityflo",
    "ats": "keka",
-   "jobs": 9,
+   "jobs": 10,
    "error": null
   },
   {
    "company": "Clearwater Analytics",
    "ats": "greenhouse",
-   "jobs": 14,
+   "jobs": 16,
    "error": null
   },
   {
    "company": "Cloudflare",
    "ats": "greenhouse",
-   "jobs": 539,
+   "jobs": 544,
    "error": null
   },
   {
@@ -2657,13 +2557,13 @@
   {
    "company": "Cognition",
    "ats": "ashby",
-   "jobs": 126,
+   "jobs": 129,
    "error": null
   },
   {
    "company": "Coinbase",
    "ats": "greenhouse",
-   "jobs": 253,
+   "jobs": 255,
    "error": null
   },
   {
@@ -2675,7 +2575,7 @@
   {
    "company": "Commvault",
    "ats": "greenhouse",
-   "jobs": 58,
+   "jobs": 59,
    "error": null
   },
   {
@@ -2687,7 +2587,7 @@
   {
    "company": "Composio",
    "ats": "ashby",
-   "jobs": 31,
+   "jobs": 30,
    "error": null
   },
   {
@@ -2699,13 +2599,13 @@
   {
    "company": "Coursera",
    "ats": "greenhouse",
-   "jobs": 35,
+   "jobs": 44,
    "error": null
   },
   {
    "company": "CRED",
    "ats": "lever",
-   "jobs": 10,
+   "jobs": 11,
    "error": null
   },
   {
@@ -2723,7 +2623,7 @@
   {
    "company": "CureBay",
    "ats": "keka",
-   "jobs": 171,
+   "jobs": 172,
    "error": null
   },
   {
@@ -2741,13 +2641,13 @@
   {
    "company": "Databricks",
    "ats": "greenhouse",
-   "jobs": 832,
+   "jobs": 819,
    "error": null
   },
   {
    "company": "Datadog",
    "ats": "greenhouse",
-   "jobs": 391,
+   "jobs": 393,
    "error": null
   },
   {
@@ -2759,7 +2659,7 @@
   {
    "company": "Deliveroo",
    "ats": "greenhouse",
-   "jobs": 190,
+   "jobs": 191,
    "error": null
   },
   {
@@ -2837,13 +2737,13 @@
   {
    "company": "Elastic",
    "ats": "greenhouse",
-   "jobs": 366,
+   "jobs": 368,
    "error": null
   },
   {
    "company": "ElevenLabs",
    "ats": "ashby",
-   "jobs": 91,
+   "jobs": 87,
    "error": null
   },
   {
@@ -2867,7 +2767,7 @@
   {
    "company": "Esri (global; New Delhi R&D centre)",
    "ats": "greenhouse",
-   "jobs": 454,
+   "jobs": 451,
    "error": null
   },
   {
@@ -2879,19 +2779,19 @@
   {
    "company": "Experian",
    "ats": "smartrecruiters",
-   "jobs": 416,
+   "jobs": 415,
    "error": null
   },
   {
    "company": "FactSet",
    "ats": "workday",
-   "jobs": 18,
+   "jobs": 16,
    "error": null
   },
   {
    "company": "Fam (FamPay)",
    "ats": "lever",
-   "jobs": 9,
+   "jobs": 8,
    "error": null
   },
   {
@@ -2915,7 +2815,7 @@
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "jobs": 137,
+   "jobs": 144,
    "error": null
   },
   {
@@ -2939,7 +2839,7 @@
   {
    "company": "Fivetran",
    "ats": "greenhouse",
-   "jobs": 179,
+   "jobs": 176,
    "error": null
   },
   {
@@ -2951,7 +2851,7 @@
   {
    "company": "Freshworks",
    "ats": "smartrecruiters",
-   "jobs": 111,
+   "jobs": 109,
    "error": null
   },
   {
@@ -2969,7 +2869,7 @@
   {
    "company": "Gainsight",
    "ats": "ashby",
-   "jobs": 22,
+   "jobs": 23,
    "error": null
   },
   {
@@ -3017,13 +2917,13 @@
   {
    "company": "GitLab",
    "ats": "greenhouse",
-   "jobs": 229,
+   "jobs": 231,
    "error": null
   },
   {
    "company": "GiveDirectly",
    "ats": "greenhouse",
-   "jobs": 23,
+   "jobs": 25,
    "error": null
   },
   {
@@ -3035,13 +2935,13 @@
   {
    "company": "Glance (InMobi)",
    "ats": "greenhouse",
-   "jobs": 21,
+   "jobs": 23,
    "error": null
   },
   {
    "company": "Glean",
    "ats": "greenhouse",
-   "jobs": 116,
+   "jobs": 113,
    "error": null
   },
   {
@@ -3053,37 +2953,37 @@
   {
    "company": "Globalization Partners (G-P)",
    "ats": "greenhouse",
-   "jobs": 53,
+   "jobs": 52,
    "error": null
   },
   {
    "company": "GoKwik",
    "ats": "keka",
-   "jobs": 25,
+   "jobs": 19,
    "error": null
   },
   {
    "company": "GovTech Singapore",
    "ats": "greenhouse",
-   "jobs": 266,
+   "jobs": 263,
    "error": null
   },
   {
    "company": "Grab",
    "ats": "smartrecruiters",
-   "jobs": 423,
+   "jobs": 421,
    "error": null
   },
   {
    "company": "Grafana Labs",
    "ats": "greenhouse",
-   "jobs": 128,
+   "jobs": 127,
    "error": null
   },
   {
    "company": "Groww",
    "ats": "greenhouse",
-   "jobs": 10,
+   "jobs": 11,
    "error": null
   },
   {
@@ -3101,13 +3001,13 @@
   {
    "company": "Harness",
    "ats": "greenhouse",
-   "jobs": 63,
+   "jobs": 62,
    "error": null
   },
   {
    "company": "Harvey",
    "ats": "ashby",
-   "jobs": 356,
+   "jobs": 349,
    "error": null
   },
   {
@@ -3143,7 +3043,7 @@
   {
    "company": "ID.me",
    "ats": "greenhouse",
-   "jobs": 41,
+   "jobs": 40,
    "error": null
   },
   {
@@ -3161,13 +3061,13 @@
   {
    "company": "Inc42",
    "ats": "keka",
-   "jobs": 26,
+   "jobs": 27,
    "error": null
   },
   {
    "company": "InMobi",
    "ats": "greenhouse",
-   "jobs": 65,
+   "jobs": 68,
    "error": null
   },
   {
@@ -3197,7 +3097,7 @@
   {
    "company": "Ixigo Trains",
    "ats": "smartrecruiters",
-   "jobs": 8,
+   "jobs": 9,
    "error": null
   },
   {
@@ -3209,7 +3109,7 @@
   {
    "company": "Jodo",
    "ats": "keka",
-   "jobs": 11,
+   "jobs": 10,
    "error": null
   },
   {
@@ -3245,7 +3145,7 @@
   {
    "company": "Ketto",
    "ats": "keka",
-   "jobs": 53,
+   "jobs": 49,
    "error": null
   },
   {
@@ -3263,7 +3163,7 @@
   {
    "company": "Kong",
    "ats": "ashby",
-   "jobs": 121,
+   "jobs": 126,
    "error": null
   },
   {
@@ -3275,7 +3175,7 @@
   {
    "company": "Kraken",
    "ats": "ashby",
-   "jobs": 47,
+   "jobs": 48,
    "error": null
   },
   {
@@ -3317,7 +3217,7 @@
   {
    "company": "Liminal Custody",
    "ats": "keka",
-   "jobs": 13,
+   "jobs": 12,
    "error": null
   },
   {
@@ -3329,7 +3229,7 @@
   {
    "company": "Loop Health",
    "ats": "keka",
-   "jobs": 30,
+   "jobs": 29,
    "error": null
   },
   {
@@ -3341,7 +3241,7 @@
   {
    "company": "Mantra4Change",
    "ats": "keka",
-   "jobs": 6,
+   "jobs": 5,
    "error": null
   },
   {
@@ -3371,7 +3271,7 @@
   {
    "company": "Meesho (incl. Financial Services)",
    "ats": "lever",
-   "jobs": 61,
+   "jobs": 62,
    "error": null
   },
   {
@@ -3383,7 +3283,7 @@
   {
    "company": "Mindtickle",
    "ats": "lever",
-   "jobs": 16,
+   "jobs": 17,
    "error": null
   },
   {
@@ -3395,7 +3295,7 @@
   {
    "company": "MongoDB",
    "ats": "greenhouse",
-   "jobs": 434,
+   "jobs": 437,
    "error": null
   },
   {
@@ -3419,7 +3319,7 @@
   {
    "company": "Mozilla",
    "ats": "greenhouse",
-   "jobs": 171,
+   "jobs": 140,
    "error": null
   },
   {
@@ -3443,7 +3343,7 @@
   {
    "company": "Nava PBC",
    "ats": "greenhouse",
-   "jobs": 18,
+   "jobs": 21,
    "error": null
   },
   {
@@ -3485,7 +3385,7 @@
   {
    "company": "Notion",
    "ats": "ashby",
-   "jobs": 173,
+   "jobs": 171,
    "error": null
   },
   {
@@ -3510,7 +3410,7 @@
    "company": "NXP Semiconductors",
    "ats": "workday",
    "jobs": 0,
-   "error": "422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
+   "error": "429 Client Error: Too Many Requests for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
   },
   {
    "company": "Observe.AI",
@@ -3521,7 +3421,7 @@
   {
    "company": "Okta",
    "ats": "greenhouse",
-   "jobs": 350,
+   "jobs": 347,
    "error": null
   },
   {
@@ -3533,19 +3433,19 @@
   {
    "company": "One Acre Fund",
    "ats": "greenhouse",
-   "jobs": 43,
+   "jobs": 46,
    "error": null
   },
   {
    "company": "OpenAI",
    "ats": "ashby",
-   "jobs": 885,
+   "jobs": 882,
    "error": null
   },
   {
    "company": "OpenGov",
    "ats": "ashby",
-   "jobs": 85,
+   "jobs": 84,
    "error": null
   },
   {
@@ -3569,7 +3469,7 @@
   {
    "company": "Payoneer",
    "ats": "greenhouse",
-   "jobs": 99,
+   "jobs": 94,
    "error": null
   },
   {
@@ -3587,7 +3487,7 @@
   {
    "company": "Penta Group",
    "ats": "lever",
-   "jobs": 5,
+   "jobs": 4,
    "error": null
   },
   {
@@ -3599,7 +3499,7 @@
   {
    "company": "Perplexity",
    "ats": "ashby",
-   "jobs": 145,
+   "jobs": 146,
    "error": null
   },
   {
@@ -3623,7 +3523,7 @@
   {
    "company": "Plaid",
    "ats": "ashby",
-   "jobs": 142,
+   "jobs": 139,
    "error": null
   },
   {
@@ -3695,14 +3595,14 @@
   {
    "company": "Razorpay",
    "ats": "greenhouse",
-   "jobs": 13,
+   "jobs": 17,
    "error": null
   },
   {
    "company": "Red Hat",
    "ats": "workday",
-   "jobs": 7,
-   "error": null
+   "jobs": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/Jobs/jobs"
   },
   {
    "company": "Redis",
@@ -3719,25 +3619,25 @@
   {
    "company": "Ripple",
    "ats": "greenhouse",
-   "jobs": 102,
+   "jobs": 97,
    "error": null
   },
   {
    "company": "Robinhood",
    "ats": "greenhouse",
-   "jobs": 178,
+   "jobs": 179,
    "error": null
   },
   {
    "company": "Roland Berger",
    "ats": "smartrecruiters",
-   "jobs": 215,
+   "jobs": 214,
    "error": null
   },
   {
    "company": "Rubrik",
    "ats": "greenhouse",
-   "jobs": 230,
+   "jobs": 234,
    "error": null
   },
   {
@@ -3761,7 +3661,7 @@
   {
    "company": "Samsara",
    "ats": "greenhouse",
-   "jobs": 305,
+   "jobs": 312,
    "error": null
   },
   {
@@ -3773,13 +3673,13 @@
   {
    "company": "Sardine",
    "ats": "ashby",
-   "jobs": 37,
+   "jobs": 33,
    "error": null
   },
   {
    "company": "Sarvam AI",
    "ats": "ashby",
-   "jobs": 48,
+   "jobs": 47,
    "error": null
   },
   {
@@ -3797,7 +3697,7 @@
   {
    "company": "Scale AI",
    "ats": "greenhouse",
-   "jobs": 159,
+   "jobs": 160,
    "error": null
   },
   {
@@ -3809,7 +3709,7 @@
   {
    "company": "ServiceNow",
    "ats": "smartrecruiters",
-   "jobs": 0,
+   "jobs": 2,
    "error": null
   },
   {
@@ -3827,7 +3727,7 @@
   {
    "company": "Sid's Farm",
    "ats": "keka",
-   "jobs": 28,
+   "jobs": 29,
    "error": null
   },
   {
@@ -3869,8 +3769,8 @@
   {
    "company": "Snap Inc",
    "ats": "workday",
-   "jobs": 2,
-   "error": null
+   "jobs": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
   },
   {
    "company": "Snitch",
@@ -3881,25 +3781,25 @@
   {
    "company": "Snowflake",
    "ats": "ashby",
-   "jobs": 398,
+   "jobs": 417,
    "error": null
   },
   {
    "company": "Socure",
    "ats": "ashby",
-   "jobs": 82,
+   "jobs": 80,
    "error": null
   },
   {
    "company": "SpotDraft",
    "ats": "ashby",
-   "jobs": 12,
+   "jobs": 11,
    "error": null
   },
   {
    "company": "Spotify",
    "ats": "lever",
-   "jobs": 103,
+   "jobs": 0,
    "error": null
   },
   {
@@ -3929,13 +3829,13 @@
   {
    "company": "Stripe",
    "ats": "greenhouse",
-   "jobs": 738,
+   "jobs": 735,
    "error": null
   },
   {
    "company": "Sumo Logic",
    "ats": "greenhouse",
-   "jobs": 25,
+   "jobs": 27,
    "error": null
   },
   {
@@ -3953,13 +3853,13 @@
   {
    "company": "Swiggy",
    "ats": "smartrecruiters",
-   "jobs": 136,
+   "jobs": 135,
    "error": null
   },
   {
    "company": "Syneos Health",
    "ats": "workday",
-   "jobs": 179,
+   "jobs": 181,
    "error": null
   },
   {
@@ -3971,7 +3871,7 @@
   {
    "company": "Tarento",
    "ats": "keka",
-   "jobs": 32,
+   "jobs": 34,
    "error": null
   },
   {
@@ -3983,7 +3883,7 @@
   {
    "company": "Teach For All",
    "ats": "greenhouse",
-   "jobs": 8,
+   "jobs": 9,
    "error": null
   },
   {
@@ -4001,7 +3901,7 @@
   {
    "company": "The Agency Fund",
    "ats": "ashby",
-   "jobs": 4,
+   "jobs": 6,
    "error": null
   },
   {
@@ -4013,7 +3913,7 @@
   {
    "company": "The Apprentice Project (TAP)",
    "ats": "keka",
-   "jobs": 13,
+   "jobs": 12,
    "error": null
   },
   {
@@ -4025,7 +3925,7 @@
   {
    "company": "The Nature Conservancy",
    "ats": "workday",
-   "jobs": 4,
+   "jobs": 5,
    "error": null
   },
   {
@@ -4055,19 +3955,19 @@
   {
    "company": "Tide",
    "ats": "greenhouse",
-   "jobs": 86,
+   "jobs": 87,
    "error": null
   },
   {
    "company": "Toast",
    "ats": "greenhouse",
-   "jobs": 275,
+   "jobs": 271,
    "error": null
   },
   {
    "company": "Together AI",
    "ats": "greenhouse",
-   "jobs": 87,
+   "jobs": 84,
    "error": null
   },
   {
@@ -4085,19 +3985,19 @@
   {
    "company": "TRM Labs",
    "ats": "ashby",
-   "jobs": 107,
+   "jobs": 109,
    "error": null
   },
   {
    "company": "Truecaller",
    "ats": "greenhouse",
-   "jobs": 34,
+   "jobs": 37,
    "error": null
   },
   {
    "company": "TrueFoundry",
    "ats": "greenhouse",
-   "jobs": 12,
+   "jobs": 13,
    "error": null
   },
   {
@@ -4109,19 +4009,19 @@
   {
    "company": "Turing",
    "ats": "greenhouse",
-   "jobs": 31,
+   "jobs": 30,
    "error": null
   },
   {
    "company": "Twilio",
    "ats": "greenhouse",
-   "jobs": 102,
+   "jobs": 101,
    "error": null
   },
   {
    "company": "UiPath",
    "ats": "ashby",
-   "jobs": 115,
+   "jobs": 111,
    "error": null
   },
   {
@@ -4133,8 +4033,8 @@
   {
    "company": "Uniphore",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://uniphore.wd503.myworkdayjobs.com/wday/cxs/uniphore/Uniphore/jobs"
+   "jobs": 6,
+   "error": null
   },
   {
    "company": "Unisys",
@@ -4193,7 +4093,7 @@
   {
    "company": "Wikimedia Foundation",
    "ats": "greenhouse",
-   "jobs": 15,
+   "jobs": 13,
    "error": null
   },
   {
@@ -4205,7 +4105,7 @@
   {
    "company": "Wise",
    "ats": "smartrecruiters",
-   "jobs": 385,
+   "jobs": 382,
    "error": null
   },
   {
@@ -4229,14 +4129,14 @@
   {
    "company": "World Food Programme",
    "ats": "workday",
-   "jobs": 1,
-   "error": null
+   "jobs": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs"
   },
   {
    "company": "World Resources Institute (WRI India)",
    "ats": "workday",
-   "jobs": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs"
+   "jobs": 6,
+   "error": null
   },
   {
    "company": "Yugabyte",
@@ -4253,13 +4153,13 @@
   {
    "company": "Zeta",
    "ats": "lever",
-   "jobs": 37,
+   "jobs": 38,
    "error": null
   },
   {
    "company": "Zeta Global",
    "ats": "greenhouse",
-   "jobs": 85,
+   "jobs": 87,
    "error": null
   },
   {
@@ -4283,13 +4183,13 @@
   {
    "company": "Zscaler",
    "ats": "greenhouse",
-   "jobs": 361,
+   "jobs": 357,
    "error": null
   },
   {
    "company": "Zuddl",
    "ats": "keka",
-   "jobs": 11,
+   "jobs": 7,
    "error": null
   },
   {
@@ -4319,7 +4219,7 @@
   {
    "company": "Feed: devnetjobsindia",
    "ats": "feed",
-   "jobs": 180,
+   "jobs": 184,
    "error": null
   },
   {
